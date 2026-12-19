@@ -24,6 +24,7 @@ return { -- Highlight, edit, and navigate code
       'yaml',
       'make',
       'cmake',
+      'cuda',
       'markdown',
       'markdown_inline',
       'bash',

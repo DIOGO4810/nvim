@@ -1,4 +1,5 @@
--- Set leader key
+-- Leader is already set at the top of init.lua (before lazy.nvim loads);
+-- repeated here so this file stays correct when sourced standalone.
 vim.g.mapleader = ' '
 vim.g.maplocalleader = ' '
 

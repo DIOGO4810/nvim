@@ -133,7 +133,7 @@ return {
     local servers = {
       clangd = {
         cmd = { 'clangd' },
-        filetypes = { 'c', 'cpp', 'objc', 'objcpp' },
+        filetypes = { 'c', 'cpp', 'objc', 'objcpp', 'cuda' },
         root_markers = { 'compile_commands.json', '.git' },
       },
       lua_ls = {

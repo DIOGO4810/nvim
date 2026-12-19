@@ -1,3 +1,8 @@
+-- Set leader key BEFORE lazy.nvim: plugin configs expand <leader> when they
+-- run inside require('lazy').setup, so this must come first.
+vim.g.mapleader = ' '
+vim.g.maplocalleader = ' '
+
 require 'core.options' -- Load general options
 require 'core.snippets' -- Custom code snippets
 vim.opt.clipboard = 'unnamedplus'
@@ -21,6 +26,7 @@ require('lazy').setup {
   require 'plugins.lualine',
   require 'plugins.treesitter',
   require 'plugins.telescope',
+  require 'plugins.remote-sshfs',
   require 'plugins.lsp',
   require 'plugins.autocompletion',
   require 'plugins.none-ls',
